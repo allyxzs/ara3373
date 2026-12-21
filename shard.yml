@@ -1,0 +1,10 @@
+name: ara3373
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Measurement & Units Challenge Generator — generates deterministic unit conversions challenges with score, time budget and a seed target (ARA 3373, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3373:
+    main: src/main.cr
